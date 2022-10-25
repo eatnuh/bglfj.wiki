@@ -1,11 +1,13 @@
-## Welcome to the bglfj wiki!
+# Welcome to the bglfj wiki!
 
-bglfj is a Java library for the components (cards, dice, pieces, boards, etc.) used in the board game, player of game and the game.
+---------------------------------------
 
-bglfj consists of three packages.
+> bglfj is a Java library for the components (cards, dice, pieces, boards, etc.) used in the board game, player of game and the game.
 
-commponent
+## bglfj consists of three packages.
 
-player
+* [component](https://github.com/eatnuh/bglfj/wiki/commpoent)
 
-game
+* [player](https://github.com/eatnuh/bglfj/wiki/player)
+
+* [game](https://github.com/eatnuh/bglfj/wiki/game)
